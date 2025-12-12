@@ -1,0 +1,1103 @@
+{
+    "version": "0.4",
+    "title": "Global Kit Styles",
+    "type": "section",
+    "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+            "These are the global theme styles configured through the Elementor Theme Styles area."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [],
+    "page_settings": {
+        "custom_typography": [
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_id": "f8cdd91",
+                "title": "Body Text",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.5,
+                    "sizes": []
+                }
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "rem",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 0.8,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 0.8,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "24b2df3",
+                "title": "h6 footer"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "rem",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1.1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1.1,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "64a9188",
+                "title": "Post title"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "em",
+                    "size": 11,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "em",
+                    "size": 5.2,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "41faea5",
+                "title": "Heading 1"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 4,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "em",
+                    "size": 3,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "em",
+                    "size": 2.3,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "9a4af2a",
+                "title": "Heading 2"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1.3,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "7b4a8b9",
+                "title": "Heading 5v2"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 2,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "77af17c",
+                "title": "Heading 4"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1.3,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "00a41b0",
+                "title": "Text Small"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "c23ad58",
+                "title": "Text Uppercase "
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1.7,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "em",
+                    "size": 1.5,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.7,
+                    "sizes": []
+                },
+                "_id": "29e28eb",
+                "title": "Text Big"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 4.5,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "em",
+                    "size": 3.6,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "em",
+                    "size": 2.6,
+                    "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "02a0e32",
+                "title": "Counter Heading"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "ee08cdb",
+                "title": "Heading 6 Roboto"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1.1,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_word_spacing": {
+                    "unit": "em",
+                    "size": "",
+                    "sizes": []
+                },
+                "_id": "cb84ae8",
+                "title": "Heading 5 Roboto"
+            },
+            {
+                "_id": "2676451",
+                "title": "Heading 3",
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 2.5,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "em",
+                    "size": 1.7,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "eaf5010",
+                "title": "Heading 5",
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1.1,
+                    "sizes": []
+                },
+                "typography_font_weight": "500"
+            },
+            {
+                "_id": "acf4150",
+                "title": "Heading 6",
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_weight": "200",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "_id": "7bf0c4b",
+                "title": "Text Footer"
+            }
+        ],
+        "system_colors": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "color": "#202020"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "color": "#FFFFFF"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "color": "#54595F"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "color": "#BC997E"
+            }
+        ],
+        "custom_colors": [
+            {
+                "_id": "e64be90",
+                "title": "White",
+                "color": "#FFFFFF"
+            },
+            {
+                "_id": "eb507f3",
+                "title": "Transparent",
+                "color": "#FFFFFF00"
+            },
+            {
+                "_id": "3f37fea",
+                "title": "Black1",
+                "color": "#3A3A3A"
+            },
+            {
+                "_id": "7af558c",
+                "title": "transparent2",
+                "color": "#FFFFFF1A"
+            },
+            {
+                "_id": "45bcc5b",
+                "title": "black2",
+                "color": "#484848"
+            },
+            {
+                "_id": "76544c2",
+                "title": "grey1",
+                "color": "#D8D8D8"
+            },
+            {
+                "_id": "faf5d15",
+                "title": "absoluteblack",
+                "color": "#000000"
+            },
+            {
+                "_id": "2b57703",
+                "title": "trans3",
+                "color": "#D8D8D8BD"
+            },
+            {
+                "_id": "730a667",
+                "title": "red1",
+                "color": "#F46A5E"
+            },
+            {
+                "_id": "ab0a9e7",
+                "title": "yellow2",
+                "color": "#FFA33E"
+            },
+            {
+                "_id": "89b15fa",
+                "title": "green2",
+                "color": "#7EC242"
+            },
+            {
+                "_id": "0af79f3",
+                "title": "blue5",
+                "color": "#89C4C8"
+            },
+            {
+                "_id": "b9731ad",
+                "title": "trans4",
+                "color": "#F0EFE6D4"
+            },
+            {
+                "_id": "1c4e034",
+                "title": "white trans2",
+                "color": "#FFFFFFDB"
+            },
+            {
+                "_id": "50714e7",
+                "title": "light grey",
+                "color": "#F8F8F8"
+            },
+            {
+                "_id": "2b95517",
+                "title": "light grey2",
+                "color": "#F0F0F0"
+            },
+            {
+                "_id": "915f45d",
+                "title": "grey2",
+                "color": "#8E8E8E"
+            },
+            {
+                "_id": "a8dcee5",
+                "title": "black trans",
+                "color": "#0000004F"
+            },
+            {
+                "_id": "69381ab",
+                "title": "grey 3",
+                "color": "#B0B0B0"
+            },
+            {
+                "_id": "c0cf2ba",
+                "title": "Black3",
+                "color": "#202020"
+            },
+            {
+                "_id": "2b96c38",
+                "title": "white blue",
+                "color": "#F4F9FC"
+            },
+            {
+                "_id": "b01ebaf",
+                "title": "Black trans2",
+                "color": "#3A3A3AC4"
+            },
+            {
+                "_id": "80e8ddb",
+                "title": "white pink",
+                "color": "#FDF7F8"
+            },
+            {
+                "_id": "2ab727e",
+                "title": "trans 3",
+                "color": "#FFFFFF4D"
+            },
+            {
+                "_id": "d117094",
+                "title": "trans5",
+                "color": "#FFFFFF8F"
+            },
+            {
+                "_id": "841fd4d",
+                "title": "black trans3",
+                "color": "#000000B0"
+            },
+            {
+                "_id": "5865318",
+                "title": "black4",
+                "color": "#0F0F0F"
+            },
+            {
+                "_id": "91c4bde",
+                "title": "Sky Blue",
+                "color": "#E8F6FF"
+            },
+            {
+                "_id": "89ca51d",
+                "title": "Bold Cyan",
+                "color": "#6BBEC4"
+            },
+            {
+                "_id": "d05bd29",
+                "title": "Basic Cyan",
+                "color": "#6BDDE4"
+            },
+            {
+                "_id": "f628a30",
+                "title": "white shade",
+                "color": "#E5E5E5"
+            }
+        ],
+        "system_typography": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                    "unit": "rem",
+                    "size": 5.5,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 4,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 3.5,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "typography_typography": "custom",
+                "typography_font_family": "Prompt",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "rem",
+                    "size": 4,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 2.5,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 2.3,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1.3,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "rem",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "rem",
+                    "size": 0.9,
+                    "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+            }
+        ],
+        "default_generic_fonts": "Sans-serif",
+        "page_title_selector": "h1.entry-title",
+        "hello_footer_copyright_text": "All rights reserved",
+        "__globals__": {
+            "body_typography_typography": "globals\/typography?id=text",
+            "body_color": "globals\/colors?id=915f45d",
+            "h1_color": "globals\/colors?id=f628a30",
+            "h1_typography_typography": "globals\/typography?id=41faea5",
+            "h2_color": "globals\/colors?id=f628a30",
+            "h2_typography_typography": "globals\/typography?id=9a4af2a",
+            "h3_color": "globals\/colors?id=f628a30",
+            "h3_typography_typography": "globals\/typography?id=2676451",
+            "h4_color": "globals\/colors?id=f628a30",
+            "h4_typography_typography": "globals\/typography?id=77af17c",
+            "h5_color": "globals\/colors?id=f628a30",
+            "h5_typography_typography": "globals\/typography?id=eaf5010",
+            "h6_color": "globals\/colors?id=f628a30",
+            "h6_typography_typography": "globals\/typography?id=acf4150",
+            "link_normal_color": "globals\/colors?id=915f45d",
+            "link_normal_typography_typography": "globals\/typography?id=text",
+            "button_typography_typography": "globals\/typography?id=c23ad58",
+            "button_background_color": "globals\/colors?id=f628a30",
+            "button_hover_background_color": "globals\/colors?id=eb507f3",
+            "button_text_color": "globals\/colors?id=5865318",
+            "button_border_color": "globals\/colors?id=f628a30",
+            "button_hover_border_color": "globals\/colors?id=f628a30",
+            "button_hover_text_color": "globals\/colors?id=e64be90",
+            "body_background_color": "globals\/colors?id=5865318",
+            "button_background_color_b": "",
+            "button_hover_background_color_b": "globals\/colors?id=e64be90"
+        },
+        "viewport_md": 768,
+        "viewport_lg": 1025,
+        "button_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+        },
+        "button_border_radius": {
+            "unit": "px",
+            "top": "90",
+            "right": "90",
+            "bottom": "90",
+            "left": "90",
+            "isLinked": true
+        },
+        "button_padding": {
+            "unit": "px",
+            "top": "22",
+            "right": "60",
+            "bottom": "22",
+            "left": "60",
+            "isLinked": false
+        },
+        "activeItemIndex": 1,
+        "button_typography_typography": "custom",
+        "button_typography_font_family": "Roboto",
+        "button_typography_font_size": {
+            "unit": "rem",
+            "size": 1,
+            "sizes": []
+        },
+        "button_typography_font_weight": "400",
+        "button_typography_line_height": {
+            "unit": "em",
+            "size": 1.5,
+            "sizes": []
+        },
+        "button_text_color": "#FFFFFF",
+        "button_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 0.9,
+            "sizes": []
+        },
+        "button_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 0.9,
+            "sizes": []
+        },
+        "button_hover_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+        },
+        "body_color": "#8E8E8E",
+        "h2_color": "#E5E5E5",
+        "h3_color": "#89C4C8",
+        "h4_color": "#89C4C8",
+        "h5_color": "#89C4C8",
+        "h6_color": "#89C4C8",
+        "container_width": {
+            "unit": "px",
+            "size": 1200,
+            "sizes": []
+        },
+        "h1_typography_typography": "custom",
+        "h1_typography_font_family": "Prompt",
+        "h1_typography_font_size": {
+            "unit": "em",
+            "size": 16,
+            "sizes": []
+        },
+        "h1_typography_font_weight": "500",
+        "h1_typography_text_transform": "uppercase",
+        "h1_typography_line_height": {
+            "unit": "em",
+            "size": 1,
+            "sizes": []
+        },
+        "h1_typography_word_spacing": {
+            "unit": "em",
+            "size": "",
+            "sizes": []
+        },
+        "h2_typography_typography": "custom",
+        "h2_typography_font_family": "Nunito",
+        "h2_typography_font_size": {
+            "unit": "rem",
+            "size": 4,
+            "sizes": []
+        },
+        "h2_typography_font_weight": "900",
+        "h2_typography_text_transform": "capitalize",
+        "h2_typography_line_height": {
+            "unit": "em",
+            "size": 1,
+            "sizes": []
+        },
+        "h2_typography_word_spacing": {
+            "unit": "em",
+            "size": "",
+            "sizes": []
+        },
+        "h3_typography_typography": "custom",
+        "h3_typography_font_family": "Nunito",
+        "h3_typography_font_size": {
+            "unit": "rem",
+            "size": 2.5,
+            "sizes": []
+        },
+        "h3_typography_font_weight": "800",
+        "h3_typography_line_height": {
+            "unit": "em",
+            "size": 1,
+            "sizes": []
+        },
+        "h3_typography_word_spacing": {
+            "unit": "em",
+            "size": "",
+            "sizes": []
+        },
+        "h4_typography_typography": "custom",
+        "h4_typography_font_family": "Nunito",
+        "h4_typography_font_size": {
+            "unit": "rem",
+            "size": 1.6,
+            "sizes": []
+        },
+        "h4_typography_font_weight": "800",
+        "h4_typography_line_height": {
+            "unit": "em",
+            "size": 1,
+            "sizes": []
+        },
+        "h4_typography_word_spacing": {
+            "unit": "em",
+            "size": "",
+            "sizes": []
+        },
+        "h5_typography_typography": "custom",
+        "h5_typography_font_family": "Nunito",
+        "h5_typography_font_size": {
+            "unit": "rem",
+            "size": 1.3,
+            "sizes": []
+        },
+        "h5_typography_font_weight": "800",
+        "h5_typography_line_height": {
+            "unit": "em",
+            "size": 1,
+            "sizes": []
+        },
+        "h5_typography_word_spacing": {
+            "unit": "em",
+            "size": "",
+            "sizes": []
+        },
+        "h6_typography_typography": "custom",
+        "h6_typography_font_family": "Oxygen",
+        "h6_typography_font_size": {
+            "unit": "rem",
+            "size": 0.9,
+            "sizes": []
+        },
+        "h6_typography_font_weight": "800",
+        "h6_typography_line_height": {
+            "unit": "em",
+            "size": 1,
+            "sizes": []
+        },
+        "h6_typography_word_spacing": {
+            "unit": "em",
+            "size": "",
+            "sizes": []
+        },
+        "button_hover_text_color": "#FFFFFF",
+        "h1_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 4,
+            "sizes": []
+        },
+        "h1_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 3.5,
+            "sizes": []
+        },
+        "h2_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 2.5,
+            "sizes": []
+        },
+        "h2_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 2.3,
+            "sizes": []
+        },
+        "h3_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 1.7,
+            "sizes": []
+        },
+        "h3_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 1.5,
+            "sizes": []
+        },
+        "h4_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 1.2,
+            "sizes": []
+        },
+        "h4_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 1.2,
+            "sizes": []
+        },
+        "h5_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 1,
+            "sizes": []
+        },
+        "h5_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 1,
+            "sizes": []
+        },
+        "h6_typography_font_size_tablet": {
+            "unit": "rem",
+            "size": 0.8,
+            "sizes": []
+        },
+        "h6_typography_font_size_mobile": {
+            "unit": "rem",
+            "size": 0.8,
+            "sizes": []
+        },
+        "body_background_background": "classic",
+        "button_background_color_stop": {
+            "unit": "%",
+            "size": 50,
+            "sizes": []
+        },
+        "button_background_gradient_type": "radial",
+        "button_hover_background_gradient_type": "radial",
+        "button_background_color_b": "#FC3B00",
+        "button_hover_background_color_b": "#FFFFFF",
+        "button_hover_border_radius": {
+            "unit": "px",
+            "top": "90",
+            "right": "90",
+            "bottom": "90",
+            "left": "90",
+            "isLinked": true
+        },
+        "body_background_color": "#0F0F0F",
+        "button_background_color": "#FFA33E",
+        "button_border_border": "solid",
+        "button_hover_border_border": "solid",
+        "button_padding_tablet": {
+            "unit": "px",
+            "top": "10",
+            "right": "20",
+            "bottom": "10",
+            "left": "20",
+            "isLinked": false
+        },
+        "button_box_shadow_box_shadow": {
+            "horizontal": 0,
+            "vertical": 16,
+            "blur": 16,
+            "spread": -8,
+            "color": "rgba(0, 0, 0, 0.2)"
+        },
+        "body_background_image": {
+            "url": "",
+            "id": "",
+            "size": "",
+            "alt": "",
+            "source": "library"
+        },
+        "body_background_position": "top left",
+        "body_background_repeat": "no-repeat",
+        "body_background_size": "cover",
+        "body_background_attachment": "fixed",
+        "button_border_color": "#89C4C8",
+        "button_hover_background_color": "#89C4C8",
+        "button_hover_border_color": "#FFA33E",
+        "h1_color": "#E5E5E5"
+    }
+}
